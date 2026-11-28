@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1795886602,
-  "generated_at_wib": "2026-11-29T00:23:22.886725+07:00",
+  "generated_at": 1795886888,
+  "generated_at_wib": "2026-11-29T00:28:08.599569+07:00",
   "agents": [
     {
       "id": "muse",
@@ -9,7 +9,7 @@
       "role_short": "MUSE",
       "task_slug": "news-image-2",
       "task_label": "news-image-2",
-      "status": "kerja",
+      "status": "diam",
       "last_update_epoch": 1795885923,
       "progress": null,
       "raw": {
@@ -287,6 +287,6 @@
     "tencent": 56,
     "kimi": 56
   },
-  "quota_updated_at": "2026-11-29T00:23:22.886725+07:00",
+  "quota_updated_at": "2026-11-29T00:28:08.599569+07:00",
   "quota_errors": []
 }
