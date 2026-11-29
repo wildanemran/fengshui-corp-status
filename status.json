@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1795916298,
-  "generated_at_wib": "2026-11-29T08:38:18.260344+07:00",
+  "generated_at": 1795916610,
+  "generated_at_wib": "2026-11-29T08:43:30.986226+07:00",
   "agents": [
     {
       "id": "muse",
@@ -9,7 +9,7 @@
       "role_short": "MUSE",
       "task_slug": "belajar-turn",
       "task_label": "belajar-turn",
-      "status": "kerja",
+      "status": "diam",
       "last_update_epoch": 1795911267,
       "progress": null,
       "raw": {
@@ -30,7 +30,7 @@
       "role_short": "NEON",
       "task_slug": "belajar-turn",
       "task_label": "belajar-turn",
-      "status": "kerja",
+      "status": "diam",
       "last_update_epoch": 1795911062,
       "progress": null,
       "raw": {
@@ -287,6 +287,6 @@
     "tencent": 56,
     "kimi": 56
   },
-  "quota_updated_at": "2026-11-29T08:38:18.260344+07:00",
+  "quota_updated_at": "2026-11-29T08:43:30.986226+07:00",
   "quota_errors": []
 }
