@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1796004799,
-  "generated_at_wib": "2026-11-30T09:13:19.898897+07:00",
+  "generated_at": 1796005090,
+  "generated_at_wib": "2026-11-30T09:18:10.248027+07:00",
   "agents": [
     {
       "id": "muse",
@@ -287,6 +287,6 @@
     "tencent": 56,
     "kimi": 56
   },
-  "quota_updated_at": "2026-11-30T09:13:19.898897+07:00",
+  "quota_updated_at": "2026-11-30T09:18:10.248027+07:00",
   "quota_errors": []
 }
