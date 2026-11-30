@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1795997318,
-  "generated_at_wib": "2026-11-30T07:08:38.852174+07:00",
+  "generated_at": 1795997612,
+  "generated_at_wib": "2026-11-30T07:13:32.219834+07:00",
   "agents": [
     {
       "id": "muse",
@@ -9,12 +9,12 @@
       "role_short": "MUSE",
       "task_slug": "belajar-turn",
       "task_label": "belajar-turn",
-      "status": "diam",
-      "last_update_epoch": 1795911267,
+      "status": "kerja",
+      "last_update_epoch": 1795997486,
       "progress": null,
       "raw": {
-        "dir_mtime": 1795911267,
-        "latest_round_mtime": 1795911062,
+        "dir_mtime": 1795997461,
+        "latest_round_mtime": 1795997551,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
@@ -30,25 +30,25 @@
       "role_short": "NEON",
       "task_slug": "belajar-turn",
       "task_label": "belajar-turn",
-      "status": "diam",
-      "last_update_epoch": 1795911062,
+      "status": "kerja",
+      "last_update_epoch": 1795997551,
       "progress": null,
       "raw": {
-        "dir_mtime": 1795911267,
-        "latest_round_mtime": 1795911062,
+        "dir_mtime": 1795997461,
+        "latest_round_mtime": 1795997551,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 94,
+      "quota_percent": 93,
       "quota": {
-        "percent": 94,
+        "percent": 93,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 94
+      "quotas": 93
     },
     {
       "id": "deepseek",
@@ -93,14 +93,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 94,
+      "quota_percent": 93,
       "quota": {
-        "percent": 94,
+        "percent": 93,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 94
+      "quotas": 93
     },
     {
       "id": "claude",
@@ -236,6 +236,13 @@
   "events": [
     {
       "agent": "neon",
+      "task": "belajar-turnitin-ai-07",
+      "from": "",
+      "to": "",
+      "time_epoch": 1795997551
+    },
+    {
+      "agent": "neon",
       "task": "belajar-turnitin-06",
       "from": "",
       "to": "",
@@ -268,25 +275,18 @@
       "from": "",
       "to": "",
       "time_epoch": 1795836772
-    },
-    {
-      "agent": "qwen",
-      "task": "turkey-planning-01",
-      "from": "",
-      "to": "",
-      "time_epoch": 1795836766
     }
   ],
   "quotas": {
-    "neon": 94,
+    "neon": 93,
     "deepseek": 56,
-    "hydrogen": 94,
+    "hydrogen": 93,
     "claude": 88,
     "glm": 56,
     "qwen": 56,
     "tencent": 56,
     "kimi": 56
   },
-  "quota_updated_at": "2026-11-30T07:08:38.852174+07:00",
+  "quota_updated_at": "2026-11-30T07:13:32.219834+07:00",
   "quota_errors": []
 }
