@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1796119691,
-  "generated_at_wib": "2026-12-01T17:08:11.338061+07:00",
+  "generated_at": 1796119987,
+  "generated_at_wib": "2026-12-01T17:13:07.403161+07:00",
   "agents": [
     {
       "id": "muse",
@@ -10,11 +10,11 @@
       "task_slug": "tiny-checker",
       "task_label": "tiny-checker",
       "status": "kerja",
-      "last_update_epoch": 1796119600,
+      "last_update_epoch": 1796119805,
       "progress": null,
       "raw": {
         "dir_mtime": 1796119580,
-        "latest_round_mtime": 1796119600,
+        "latest_round_mtime": 1796119805,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
@@ -35,20 +35,20 @@
       "progress": null,
       "raw": {
         "dir_mtime": 1796119580,
-        "latest_round_mtime": 1796119600,
+        "latest_round_mtime": 1796119805,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 97,
+      "quota_percent": 96,
       "quota": {
-        "percent": 97,
+        "percent": 96,
         "pool": "gemini",
         "limiting": "five_hour",
         "source": "agy /usage"
       },
-      "quotas": 97
+      "quotas": 96
     },
     {
       "id": "deepseek",
@@ -61,46 +61,46 @@
       "progress": null,
       "raw": {
         "dir_mtime": 1796119580,
-        "latest_round_mtime": 1796119600,
+        "latest_round_mtime": 1796119805,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 70,
+      "quota_percent": 67,
       "quota": {
-        "percent": 70,
+        "percent": 67,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 70
+      "quotas": 67
     },
     {
       "id": "hydrogen",
       "role": "Hydrogen",
       "role_short": "HYDR",
-      "task_slug": "turkey-plann",
-      "task_label": "tur-planning",
-      "status": "diam",
-      "last_update_epoch": 1795836529,
+      "task_slug": "tiny-checker",
+      "task_label": "tiny-checker",
+      "status": "kerja",
+      "last_update_epoch": 1796119730,
       "progress": null,
       "raw": {
-        "dir_mtime": 1795836773,
-        "latest_round_mtime": 1795836852,
+        "dir_mtime": 1796119580,
+        "latest_round_mtime": 1796119805,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 97,
+      "quota_percent": 96,
       "quota": {
-        "percent": 97,
+        "percent": 96,
         "pool": "gemini",
         "limiting": "five_hour",
         "source": "agy /usage"
       },
-      "quotas": 97
+      "quotas": 96
     },
     {
       "id": "claude",
@@ -139,20 +139,20 @@
       "progress": null,
       "raw": {
         "dir_mtime": 1796119580,
-        "latest_round_mtime": 1796119600,
+        "latest_round_mtime": 1796119805,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 70,
+      "quota_percent": 67,
       "quota": {
-        "percent": 70,
+        "percent": 67,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 70
+      "quotas": 67
     },
     {
       "id": "qwen",
@@ -165,20 +165,20 @@
       "progress": null,
       "raw": {
         "dir_mtime": 1796119580,
-        "latest_round_mtime": 1796119600,
+        "latest_round_mtime": 1796119805,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 70,
+      "quota_percent": 67,
       "quota": {
-        "percent": 70,
+        "percent": 67,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 70
+      "quotas": 67
     },
     {
       "id": "tencent",
@@ -197,14 +197,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 70,
+      "quota_percent": 67,
       "quota": {
-        "percent": 70,
+        "percent": 67,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 70
+      "quotas": 67
     },
     {
       "id": "kimi",
@@ -217,23 +217,37 @@
       "progress": null,
       "raw": {
         "dir_mtime": 1796119580,
-        "latest_round_mtime": 1796119600,
+        "latest_round_mtime": 1796119805,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 70,
+      "quota_percent": 67,
       "quota": {
-        "percent": 70,
+        "percent": 67,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 70
+      "quotas": 67
     }
   ],
   "events": [
+    {
+      "agent": "muse",
+      "task": "tiny-checkers-01",
+      "from": "",
+      "to": "",
+      "time_epoch": 1796119805
+    },
+    {
+      "agent": "hydrogen",
+      "task": "tiny-checkers-01",
+      "from": "",
+      "to": "",
+      "time_epoch": 1796119730
+    },
     {
       "agent": "muse",
       "task": "tiny-checkers-01",
@@ -261,32 +275,18 @@
       "from": "",
       "to": "",
       "time_epoch": 1796119453
-    },
-    {
-      "agent": "kimi",
-      "task": "tiny-checkers-01",
-      "from": "",
-      "to": "",
-      "time_epoch": 1796119215
-    },
-    {
-      "agent": "glm",
-      "task": "tiny-checkers-01",
-      "from": "",
-      "to": "",
-      "time_epoch": 1796119096
     }
   ],
   "quotas": {
-    "neon": 97,
-    "deepseek": 70,
-    "hydrogen": 97,
+    "neon": 96,
+    "deepseek": 67,
+    "hydrogen": 96,
     "claude": 80,
-    "glm": 70,
-    "qwen": 70,
-    "tencent": 70,
-    "kimi": 70
+    "glm": 67,
+    "qwen": 67,
+    "tencent": 67,
+    "kimi": 67
   },
-  "quota_updated_at": "2026-12-01T17:08:11.338061+07:00",
+  "quota_updated_at": "2026-12-01T17:13:07.403161+07:00",
   "quota_errors": []
 }
