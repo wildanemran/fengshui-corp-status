@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": 1796083695,
-  "generated_at_wib": "2026-12-01T07:08:15.548801+07:00",
+  "generated_at": 1796084004,
+  "generated_at_wib": "2026-12-01T07:13:24.651638+07:00",
   "agents": [
     {
       "id": "muse",
       "role": "Muse",
       "role_short": "MUSE",
-      "task_slug": "belajar-turn",
-      "task_label": "belajar-turn",
-      "status": "diam",
-      "last_update_epoch": 1795997831,
+      "task_slug": "belajar-rada",
+      "task_label": "belajar-rada",
+      "status": "kerja",
+      "last_update_epoch": 1796083881,
       "progress": null,
       "raw": {
-        "dir_mtime": 1795997831,
-        "latest_round_mtime": 1795997551,
+        "dir_mtime": 1796083878,
+        "latest_round_mtime": 1796084007,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
@@ -28,14 +28,14 @@
       "id": "neon",
       "role": "Neon",
       "role_short": "NEON",
-      "task_slug": "belajar-turn",
-      "task_label": "belajar-turn",
-      "status": "diam",
-      "last_update_epoch": 1795997551,
+      "task_slug": "belajar-rada",
+      "task_label": "belajar-rada",
+      "status": "kerja",
+      "last_update_epoch": 1796084007,
       "progress": null,
       "raw": {
-        "dir_mtime": 1795997831,
-        "latest_round_mtime": 1795997551,
+        "dir_mtime": 1796083878,
+        "latest_round_mtime": 1796084007,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
@@ -236,6 +236,13 @@
   "events": [
     {
       "agent": "neon",
+      "task": "belajar-radar6-08",
+      "from": "",
+      "to": "",
+      "time_epoch": 1796084007
+    },
+    {
+      "agent": "neon",
       "task": "belajar-turnitin-ai-07",
       "from": "",
       "to": "",
@@ -268,13 +275,6 @@
       "from": "",
       "to": "",
       "time_epoch": 1795836773
-    },
-    {
-      "agent": "qwen",
-      "task": "news-image-20261127",
-      "from": "",
-      "to": "",
-      "time_epoch": 1795836772
     }
   ],
   "quotas": {
@@ -287,6 +287,6 @@
     "tencent": 73,
     "kimi": 73
   },
-  "quota_updated_at": "2026-12-01T07:08:15.548801+07:00",
+  "quota_updated_at": "2026-12-01T07:13:24.651638+07:00",
   "quota_errors": []
 }
