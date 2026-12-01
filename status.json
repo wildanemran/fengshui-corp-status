@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1796127792,
-  "generated_at_wib": "2026-12-01T19:23:12.612438+07:00",
+  "generated_at": 1796128090,
+  "generated_at_wib": "2026-12-01T19:28:10.388622+07:00",
   "agents": [
     {
       "id": "muse",
@@ -9,7 +9,7 @@
       "role_short": "MUSE",
       "task_slug": "tiny-checker",
       "task_label": "tiny-checker",
-      "status": "kerja",
+      "status": "diam",
       "last_update_epoch": 1796122462,
       "progress": null,
       "raw": {
@@ -287,6 +287,6 @@
     "tencent": 58,
     "kimi": 58
   },
-  "quota_updated_at": "2026-12-01T19:23:12.612438+07:00",
+  "quota_updated_at": "2026-12-01T19:28:10.388622+07:00",
   "quota_errors": []
 }
