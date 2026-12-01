@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1796125090,
-  "generated_at_wib": "2026-12-01T18:38:10.327807+07:00",
+  "generated_at": 1796125390,
+  "generated_at_wib": "2026-12-01T18:43:10.250592+07:00",
   "agents": [
     {
       "id": "muse",
@@ -82,7 +82,7 @@
       "role_short": "HYDR",
       "task_slug": "tiny-checker",
       "task_label": "tiny-checker",
-      "status": "kerja",
+      "status": "diam",
       "last_update_epoch": 1796119730,
       "progress": null,
       "raw": {
@@ -287,6 +287,6 @@
     "tencent": 58,
     "kimi": 58
   },
-  "quota_updated_at": "2026-12-01T18:38:10.327807+07:00",
+  "quota_updated_at": "2026-12-01T18:43:10.250592+07:00",
   "quota_errors": []
 }
