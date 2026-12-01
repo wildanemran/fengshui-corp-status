@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": 1796119388,
-  "generated_at_wib": "2026-12-01T17:03:08.378580+07:00",
+  "generated_at": 1796119691,
+  "generated_at_wib": "2026-12-01T17:08:11.338061+07:00",
   "agents": [
     {
       "id": "muse",
       "role": "Muse",
       "role_short": "MUSE",
-      "task_slug": "belajar-rada",
-      "task_label": "belajar-rada",
-      "status": "diam",
-      "last_update_epoch": 1796084314,
+      "task_slug": "tiny-checker",
+      "task_label": "tiny-checker",
+      "status": "kerja",
+      "last_update_epoch": 1796119600,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796084314,
-        "latest_round_mtime": 1796084077,
+        "dir_mtime": 1796119580,
+        "latest_round_mtime": 1796119600,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
@@ -28,53 +28,53 @@
       "id": "neon",
       "role": "Neon",
       "role_short": "NEON",
-      "task_slug": "belajar-rada",
-      "task_label": "belajar-rada",
-      "status": "diam",
-      "last_update_epoch": 1796084077,
+      "task_slug": "tiny-checker",
+      "task_label": "tiny-checker",
+      "status": "kerja",
+      "last_update_epoch": 1796119453,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796084314,
-        "latest_round_mtime": 1796084077,
+        "dir_mtime": 1796119580,
+        "latest_round_mtime": 1796119600,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 100,
+      "quota_percent": 97,
       "quota": {
-        "percent": 100,
+        "percent": 97,
         "pool": "gemini",
-        "limiting": "weekly",
+        "limiting": "five_hour",
         "source": "agy /usage"
       },
-      "quotas": 100
+      "quotas": 97
     },
     {
       "id": "deepseek",
       "role": "DeepSeek",
       "role_short": "DPSK",
-      "task_slug": "turkey-plann",
-      "task_label": "tur-planning",
-      "status": "diam",
-      "last_update_epoch": 1795836327,
+      "task_slug": "tiny-checker",
+      "task_label": "tiny-checker",
+      "status": "kerja",
+      "last_update_epoch": 1796119472,
       "progress": null,
       "raw": {
-        "dir_mtime": 1795836773,
-        "latest_round_mtime": 1795836852,
+        "dir_mtime": 1796119580,
+        "latest_round_mtime": 1796119600,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 71,
+      "quota_percent": 70,
       "quota": {
-        "percent": 71,
+        "percent": 70,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 71
+      "quotas": 70
     },
     {
       "id": "hydrogen",
@@ -93,14 +93,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 100,
+      "quota_percent": 97,
       "quota": {
-        "percent": 100,
+        "percent": 97,
         "pool": "gemini",
-        "limiting": "weekly",
+        "limiting": "five_hour",
         "source": "agy /usage"
       },
-      "quotas": 100
+      "quotas": 97
     },
     {
       "id": "claude",
@@ -119,14 +119,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 88,
+      "quota_percent": 80,
       "quota": {
-        "percent": 88,
+        "percent": 80,
         "pool": "claude_gpt",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 88
+      "quotas": 80
     },
     {
       "id": "glm",
@@ -138,47 +138,47 @@
       "last_update_epoch": 1796119096,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796118980,
-        "latest_round_mtime": 1796119215,
+        "dir_mtime": 1796119580,
+        "latest_round_mtime": 1796119600,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 71,
+      "quota_percent": 70,
       "quota": {
-        "percent": 71,
+        "percent": 70,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 71
+      "quotas": 70
     },
     {
       "id": "qwen",
       "role": "Qwen",
       "role_short": "QWEN",
-      "task_slug": "news-image-2",
-      "task_label": "news-image-2",
-      "status": "diam",
-      "last_update_epoch": 1795836772,
+      "task_slug": "tiny-checker",
+      "task_label": "tiny-checker",
+      "status": "kerja",
+      "last_update_epoch": 1796119580,
       "progress": null,
       "raw": {
-        "dir_mtime": 1795885923,
-        "latest_round_mtime": 1795836997,
+        "dir_mtime": 1796119580,
+        "latest_round_mtime": 1796119600,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 71,
+      "quota_percent": 70,
       "quota": {
-        "percent": 71,
+        "percent": 70,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 71
+      "quotas": 70
     },
     {
       "id": "tencent",
@@ -197,14 +197,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 71,
+      "quota_percent": 70,
       "quota": {
-        "percent": 71,
+        "percent": 70,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 71
+      "quotas": 70
     },
     {
       "id": "kimi",
@@ -216,24 +216,52 @@
       "last_update_epoch": 1796119215,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796118980,
-        "latest_round_mtime": 1796119215,
+        "dir_mtime": 1796119580,
+        "latest_round_mtime": 1796119600,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 71,
+      "quota_percent": 70,
       "quota": {
-        "percent": 71,
+        "percent": 70,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 71
+      "quotas": 70
     }
   ],
   "events": [
+    {
+      "agent": "muse",
+      "task": "tiny-checkers-01",
+      "from": "",
+      "to": "",
+      "time_epoch": 1796119600
+    },
+    {
+      "agent": "qwen",
+      "task": "tiny-checkers-01",
+      "from": "",
+      "to": "",
+      "time_epoch": 1796119580
+    },
+    {
+      "agent": "deepseek",
+      "task": "tiny-checkers-01",
+      "from": "",
+      "to": "",
+      "time_epoch": 1796119472
+    },
+    {
+      "agent": "neon",
+      "task": "tiny-checkers-01",
+      "from": "",
+      "to": "",
+      "time_epoch": 1796119453
+    },
     {
       "agent": "kimi",
       "task": "tiny-checkers-01",
@@ -247,46 +275,18 @@
       "from": "",
       "to": "",
       "time_epoch": 1796119096
-    },
-    {
-      "agent": "neon",
-      "task": "belajar-radar6-08",
-      "from": "",
-      "to": "",
-      "time_epoch": 1796084077
-    },
-    {
-      "agent": "neon",
-      "task": "belajar-turnitin-ai-07",
-      "from": "",
-      "to": "",
-      "time_epoch": 1795997551
-    },
-    {
-      "agent": "neon",
-      "task": "belajar-turnitin-06",
-      "from": "",
-      "to": "",
-      "time_epoch": 1795911062
-    },
-    {
-      "agent": "muse",
-      "task": "news-image-20261127",
-      "from": "",
-      "to": "",
-      "time_epoch": 1795836997
     }
   ],
   "quotas": {
-    "neon": 100,
-    "deepseek": 71,
-    "hydrogen": 100,
-    "claude": 88,
-    "glm": 71,
-    "qwen": 71,
-    "tencent": 71,
-    "kimi": 71
+    "neon": 97,
+    "deepseek": 70,
+    "hydrogen": 97,
+    "claude": 80,
+    "glm": 70,
+    "qwen": 70,
+    "tencent": 70,
+    "kimi": 70
   },
-  "quota_updated_at": "2026-12-01T17:03:08.378580+07:00",
+  "quota_updated_at": "2026-12-01T17:08:11.338061+07:00",
   "quota_errors": []
 }
