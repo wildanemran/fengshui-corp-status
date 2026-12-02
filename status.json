@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1796222591,
-  "generated_at_wib": "2026-12-02T21:43:11.165142+07:00",
+  "generated_at": 1796222898,
+  "generated_at_wib": "2026-12-02T21:48:18.381930+07:00",
   "agents": [
     {
       "id": "muse",
@@ -10,10 +10,10 @@
       "task_slug": "nonogram-sol",
       "task_label": "nonogram-sol",
       "status": "kerja",
-      "last_update_epoch": 1796221905,
+      "last_update_epoch": 1796222740,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796221905,
+        "dir_mtime": 1796222740,
         "latest_round_mtime": 1796222023,
         "has_result": false,
         "last_error": null,
@@ -34,21 +34,21 @@
       "last_update_epoch": 1796221610,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796221905,
+        "dir_mtime": 1796222740,
         "latest_round_mtime": 1796222023,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 91,
+      "quota_percent": 90,
       "quota": {
-        "percent": 91,
+        "percent": 90,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 91
+      "quotas": 90
     },
     {
       "id": "deepseek",
@@ -60,7 +60,7 @@
       "last_update_epoch": 1796221451,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796221905,
+        "dir_mtime": 1796222740,
         "latest_round_mtime": 1796222023,
         "has_result": false,
         "last_error": null,
@@ -86,21 +86,21 @@
       "last_update_epoch": 1796221542,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796221905,
+        "dir_mtime": 1796222740,
         "latest_round_mtime": 1796222023,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 91,
+      "quota_percent": 90,
       "quota": {
-        "percent": 91,
+        "percent": 90,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 91
+      "quotas": 90
     },
     {
       "id": "claude",
@@ -138,7 +138,7 @@
       "last_update_epoch": 1796222023,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796221905,
+        "dir_mtime": 1796222740,
         "latest_round_mtime": 1796222023,
         "has_result": false,
         "last_error": null,
@@ -164,7 +164,7 @@
       "last_update_epoch": 1796222003,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796221905,
+        "dir_mtime": 1796222740,
         "latest_round_mtime": 1796222023,
         "has_result": false,
         "last_error": null,
@@ -190,7 +190,7 @@
       "last_update_epoch": 1796221466,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796221905,
+        "dir_mtime": 1796222740,
         "latest_round_mtime": 1796222023,
         "has_result": false,
         "last_error": null,
@@ -216,7 +216,7 @@
       "last_update_epoch": 1796221424,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796221905,
+        "dir_mtime": 1796222740,
         "latest_round_mtime": 1796222023,
         "has_result": false,
         "last_error": null,
@@ -278,15 +278,15 @@
     }
   ],
   "quotas": {
-    "neon": 91,
+    "neon": 90,
     "deepseek": 50,
-    "hydrogen": 91,
+    "hydrogen": 90,
     "claude": 74,
     "glm": 50,
     "qwen": 50,
     "tencent": 50,
     "kimi": 50
   },
-  "quota_updated_at": "2026-12-02T21:43:11.165142+07:00",
+  "quota_updated_at": "2026-12-02T21:48:18.381930+07:00",
   "quota_errors": []
 }
