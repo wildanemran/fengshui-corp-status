@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1796221399,
-  "generated_at_wib": "2026-12-02T21:23:19.777748+07:00",
+  "generated_at": 1796221705,
+  "generated_at_wib": "2026-12-02T21:28:25.108087+07:00",
   "agents": [
     {
       "id": "muse",
@@ -14,7 +14,7 @@
       "progress": null,
       "raw": {
         "dir_mtime": 1796221311,
-        "latest_round_mtime": 1796221403,
+        "latest_round_mtime": 1796221610,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
@@ -28,79 +28,79 @@
       "id": "neon",
       "role": "Neon",
       "role_short": "NEON",
-      "task_slug": "belajar-ev-m",
-      "task_label": "belajar-ev-m",
-      "status": "diam",
-      "last_update_epoch": 1796170258,
+      "task_slug": "nonogram-sol",
+      "task_label": "nonogram-sol",
+      "status": "kerja",
+      "last_update_epoch": 1796221610,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796170472,
-        "latest_round_mtime": 1796170258,
+        "dir_mtime": 1796221311,
+        "latest_round_mtime": 1796221610,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 92,
+      "quota_percent": 90,
       "quota": {
-        "percent": 92,
+        "percent": 90,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 92
+      "quotas": 90
     },
     {
       "id": "deepseek",
       "role": "DeepSeek",
       "role_short": "DPSK",
-      "task_slug": "tiny-checker",
-      "task_label": "tiny-checker",
-      "status": "diam",
-      "last_update_epoch": 1796119472,
+      "task_slug": "nonogram-sol",
+      "task_label": "nonogram-sol",
+      "status": "kerja",
+      "last_update_epoch": 1796221451,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796121361,
-        "latest_round_mtime": 1796122462,
+        "dir_mtime": 1796221311,
+        "latest_round_mtime": 1796221610,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 61,
+      "quota_percent": 56,
       "quota": {
-        "percent": 61,
+        "percent": 56,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 61
+      "quotas": 56
     },
     {
       "id": "hydrogen",
       "role": "Hydrogen",
       "role_short": "HYDR",
-      "task_slug": "tiny-checker",
-      "task_label": "tiny-checker",
-      "status": "diam",
-      "last_update_epoch": 1796119730,
+      "task_slug": "nonogram-sol",
+      "task_label": "nonogram-sol",
+      "status": "kerja",
+      "last_update_epoch": 1796221542,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796121361,
-        "latest_round_mtime": 1796122462,
+        "dir_mtime": 1796221311,
+        "latest_round_mtime": 1796221610,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 92,
+      "quota_percent": 90,
       "quota": {
-        "percent": 92,
+        "percent": 90,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 92
+      "quotas": 90
     },
     {
       "id": "claude",
@@ -132,161 +132,161 @@
       "id": "glm",
       "role": "GLM",
       "role_short": "GLM",
-      "task_slug": "tiny-checker",
-      "task_label": "tiny-checker",
-      "status": "diam",
-      "last_update_epoch": 1796119096,
+      "task_slug": "nonogram-sol",
+      "task_label": "nonogram-sol",
+      "status": "kerja",
+      "last_update_epoch": 1796221419,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796121361,
-        "latest_round_mtime": 1796122462,
+        "dir_mtime": 1796221311,
+        "latest_round_mtime": 1796221610,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 61,
+      "quota_percent": 56,
       "quota": {
-        "percent": 61,
+        "percent": 56,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 61
+      "quotas": 56
     },
     {
       "id": "qwen",
       "role": "Qwen",
       "role_short": "QWEN",
-      "task_slug": "tiny-checker",
-      "task_label": "tiny-checker",
-      "status": "diam",
-      "last_update_epoch": 1796119580,
+      "task_slug": "nonogram-sol",
+      "task_label": "nonogram-sol",
+      "status": "kerja",
+      "last_update_epoch": 1796221451,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796121361,
-        "latest_round_mtime": 1796122462,
+        "dir_mtime": 1796221311,
+        "latest_round_mtime": 1796221610,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 61,
+      "quota_percent": 56,
       "quota": {
-        "percent": 61,
+        "percent": 56,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 61
+      "quotas": 56
     },
     {
       "id": "tencent",
       "role": "Tencent",
       "role_short": "TENC",
-      "task_slug": "tiny-checker",
-      "task_label": "tiny-checker",
-      "status": "diam",
-      "last_update_epoch": 1796120030,
+      "task_slug": "nonogram-sol",
+      "task_label": "nonogram-sol",
+      "status": "kerja",
+      "last_update_epoch": 1796221466,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796121361,
-        "latest_round_mtime": 1796122462,
+        "dir_mtime": 1796221311,
+        "latest_round_mtime": 1796221610,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 61,
+      "quota_percent": 56,
       "quota": {
-        "percent": 61,
+        "percent": 56,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 61
+      "quotas": 56
     },
     {
       "id": "kimi",
       "role": "Kimi",
       "role_short": "KIMI",
-      "task_slug": "tiny-checker",
-      "task_label": "tiny-checker",
-      "status": "diam",
-      "last_update_epoch": 1796119215,
+      "task_slug": "nonogram-sol",
+      "task_label": "nonogram-sol",
+      "status": "kerja",
+      "last_update_epoch": 1796221424,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796121361,
-        "latest_round_mtime": 1796122462,
+        "dir_mtime": 1796221311,
+        "latest_round_mtime": 1796221610,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 61,
+      "quota_percent": 56,
       "quota": {
-        "percent": 61,
+        "percent": 56,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 61
+      "quotas": 56
     }
   ],
   "events": [
     {
-      "agent": "muse",
+      "agent": "neon",
       "task": "nonogram-solver-01",
       "from": "",
       "to": "",
-      "time_epoch": 1796221403
+      "time_epoch": 1796221610
     },
     {
-      "agent": "neon",
-      "task": "belajar-ev-model-09",
+      "agent": "hydrogen",
+      "task": "nonogram-solver-01",
       "from": "",
       "to": "",
-      "time_epoch": 1796170258
+      "time_epoch": 1796221542
     },
     {
-      "agent": "muse",
-      "task": "tiny-checkers-01",
+      "agent": "tencent",
+      "task": "nonogram-solver-01",
       "from": "",
       "to": "",
-      "time_epoch": 1796122462
+      "time_epoch": 1796221466
     },
     {
-      "agent": "muse",
-      "task": "tiny-checkers-01",
+      "agent": "deepseek",
+      "task": "nonogram-solver-01",
       "from": "",
       "to": "",
-      "time_epoch": 1796122446
+      "time_epoch": 1796221451
     },
     {
-      "agent": "muse",
-      "task": "tiny-checkers-01",
+      "agent": "qwen",
+      "task": "nonogram-solver-01",
       "from": "",
       "to": "",
-      "time_epoch": 1796122404
+      "time_epoch": 1796221451
     },
     {
-      "agent": "muse",
-      "task": "tiny-checkers-01",
+      "agent": "kimi",
+      "task": "nonogram-solver-01",
       "from": "",
       "to": "",
-      "time_epoch": 1796121361
+      "time_epoch": 1796221424
     }
   ],
   "quotas": {
-    "neon": 92,
-    "deepseek": 61,
-    "hydrogen": 92,
+    "neon": 90,
+    "deepseek": 56,
+    "hydrogen": 90,
     "claude": 74,
-    "glm": 61,
-    "qwen": 61,
-    "tencent": 61,
-    "kimi": 61
+    "glm": 56,
+    "qwen": 56,
+    "tencent": 56,
+    "kimi": 56
   },
-  "quota_updated_at": "2026-12-02T21:23:19.777748+07:00",
+  "quota_updated_at": "2026-12-02T21:28:25.108087+07:00",
   "quota_errors": []
 }
