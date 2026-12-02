@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1796175495,
-  "generated_at_wib": "2026-12-02T08:38:15.873694+07:00",
+  "generated_at": 1796175789,
+  "generated_at_wib": "2026-12-02T08:43:09.851674+07:00",
   "agents": [
     {
       "id": "muse",
@@ -30,7 +30,7 @@
       "role_short": "NEON",
       "task_slug": "belajar-ev-m",
       "task_label": "belajar-ev-m",
-      "status": "kerja",
+      "status": "diam",
       "last_update_epoch": 1796170258,
       "progress": null,
       "raw": {
@@ -287,6 +287,6 @@
     "tencent": 61,
     "kimi": 61
   },
-  "quota_updated_at": "2026-12-02T08:38:15.873694+07:00",
+  "quota_updated_at": "2026-12-02T08:43:09.851674+07:00",
   "quota_errors": []
 }
