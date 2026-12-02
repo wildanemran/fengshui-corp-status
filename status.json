@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1796223500,
-  "generated_at_wib": "2026-12-02T21:58:20.177912+07:00",
+  "generated_at": 1796223790,
+  "generated_at_wib": "2026-12-02T22:03:10.569046+07:00",
   "agents": [
     {
       "id": "muse",
@@ -41,14 +41,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 90,
+      "quota_percent": 91,
       "quota": {
-        "percent": 90,
+        "percent": 91,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 90
+      "quotas": 91
     },
     {
       "id": "deepseek",
@@ -93,14 +93,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 90,
+      "quota_percent": 91,
       "quota": {
-        "percent": 90,
+        "percent": 91,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 90
+      "quotas": 91
     },
     {
       "id": "claude",
@@ -278,15 +278,15 @@
     }
   ],
   "quotas": {
-    "neon": 90,
+    "neon": 91,
     "deepseek": 50,
-    "hydrogen": 90,
+    "hydrogen": 91,
     "claude": 74,
     "glm": 50,
     "qwen": 50,
     "tencent": 50,
     "kimi": 50
   },
-  "quota_updated_at": "2026-12-02T21:58:20.177912+07:00",
+  "quota_updated_at": "2026-12-02T22:03:10.569046+07:00",
   "quota_errors": []
 }
