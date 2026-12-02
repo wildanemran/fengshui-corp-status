@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1796222294,
-  "generated_at_wib": "2026-12-02T21:38:14.106611+07:00",
+  "generated_at": 1796222591,
+  "generated_at_wib": "2026-12-02T21:43:11.165142+07:00",
   "agents": [
     {
       "id": "muse",
@@ -67,14 +67,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 52,
+      "quota_percent": 50,
       "quota": {
-        "percent": 52,
+        "percent": 50,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 52
+      "quotas": 50
     },
     {
       "id": "hydrogen",
@@ -145,14 +145,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 52,
+      "quota_percent": 50,
       "quota": {
-        "percent": 52,
+        "percent": 50,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 52
+      "quotas": 50
     },
     {
       "id": "qwen",
@@ -171,14 +171,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 52,
+      "quota_percent": 50,
       "quota": {
-        "percent": 52,
+        "percent": 50,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 52
+      "quotas": 50
     },
     {
       "id": "tencent",
@@ -197,14 +197,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 52,
+      "quota_percent": 50,
       "quota": {
-        "percent": 52,
+        "percent": 50,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 52
+      "quotas": 50
     },
     {
       "id": "kimi",
@@ -223,14 +223,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 52,
+      "quota_percent": 50,
       "quota": {
-        "percent": 52,
+        "percent": 50,
         "pool": "cmdc",
         "limiting": "monthly",
         "source": "cmdc /api/cmdc-usage"
       },
-      "quotas": 52
+      "quotas": 50
     }
   ],
   "events": [
@@ -279,14 +279,14 @@
   ],
   "quotas": {
     "neon": 91,
-    "deepseek": 52,
+    "deepseek": 50,
     "hydrogen": 91,
     "claude": 74,
-    "glm": 52,
-    "qwen": 52,
-    "tencent": 52,
-    "kimi": 52
+    "glm": 50,
+    "qwen": 50,
+    "tencent": 50,
+    "kimi": 50
   },
-  "quota_updated_at": "2026-12-02T21:38:14.106611+07:00",
+  "quota_updated_at": "2026-12-02T21:43:11.165142+07:00",
   "quota_errors": []
 }
