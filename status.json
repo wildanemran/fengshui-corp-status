@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1796170088,
-  "generated_at_wib": "2026-12-02T07:08:08.879251+07:00",
+  "generated_at": 1796170415,
+  "generated_at_wib": "2026-12-02T07:13:35.528086+07:00",
   "agents": [
     {
       "id": "muse",
@@ -28,27 +28,27 @@
       "id": "neon",
       "role": "Neon",
       "role_short": "NEON",
-      "task_slug": "tiny-checker",
-      "task_label": "tiny-checker",
-      "status": "diam",
-      "last_update_epoch": 1796120442,
+      "task_slug": "belajar-ev-m",
+      "task_label": "belajar-ev-m",
+      "status": "kerja",
+      "last_update_epoch": 1796170258,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796121361,
-        "latest_round_mtime": 1796122462,
+        "dir_mtime": 1796170155,
+        "latest_round_mtime": 1796170258,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 94,
+      "quota_percent": 93,
       "quota": {
-        "percent": 94,
+        "percent": 93,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 94
+      "quotas": 93
     },
     {
       "id": "deepseek",
@@ -93,14 +93,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 94,
+      "quota_percent": 93,
       "quota": {
-        "percent": 94,
+        "percent": 93,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 94
+      "quotas": 93
     },
     {
       "id": "claude",
@@ -235,6 +235,13 @@
   ],
   "events": [
     {
+      "agent": "neon",
+      "task": "belajar-ev-model-09",
+      "from": "",
+      "to": "",
+      "time_epoch": 1796170258
+    },
+    {
       "agent": "muse",
       "task": "tiny-checkers-01",
       "from": "",
@@ -268,25 +275,18 @@
       "from": "",
       "to": "",
       "time_epoch": 1796120442
-    },
-    {
-      "agent": "muse",
-      "task": "tiny-checkers-01",
-      "from": "",
-      "to": "",
-      "time_epoch": 1796120118
     }
   ],
   "quotas": {
-    "neon": 94,
+    "neon": 93,
     "deepseek": 61,
-    "hydrogen": 94,
+    "hydrogen": 93,
     "claude": 80,
     "glm": 61,
     "qwen": 61,
     "tencent": 61,
     "kimi": 61
   },
-  "quota_updated_at": "2026-12-02T07:08:08.879251+07:00",
+  "quota_updated_at": "2026-12-02T07:13:35.528086+07:00",
   "quota_errors": []
 }
