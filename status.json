@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1796256789,
-  "generated_at_wib": "2026-12-03T07:13:09.601761+07:00",
+  "generated_at": 1796257088,
+  "generated_at_wib": "2026-12-03T07:18:08.141485+07:00",
   "agents": [
     {
       "id": "muse",
@@ -28,27 +28,27 @@
       "id": "neon",
       "role": "Neon",
       "role_short": "NEON",
-      "task_slug": "nonogram-sol",
-      "task_label": "nonogram-sol",
-      "status": "diam",
-      "last_update_epoch": 1796221610,
+      "task_slug": "belajar-kill",
+      "task_label": "belajar-kill",
+      "status": "kerja",
+      "last_update_epoch": 1796256864,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796222740,
-        "latest_round_mtime": 1796222023,
+        "dir_mtime": 1796257019,
+        "latest_round_mtime": 1796256864,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 92,
+      "quota_percent": 91,
       "quota": {
-        "percent": 92,
+        "percent": 91,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 92
+      "quotas": 91
     },
     {
       "id": "deepseek",
@@ -93,14 +93,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 92,
+      "quota_percent": 91,
       "quota": {
-        "percent": 92,
+        "percent": 91,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 92
+      "quotas": 91
     },
     {
       "id": "claude",
@@ -235,6 +235,13 @@
   ],
   "events": [
     {
+      "agent": "neon",
+      "task": "belajar-killswitch-10",
+      "from": "",
+      "to": "",
+      "time_epoch": 1796256864
+    },
+    {
       "agent": "glm",
       "task": "nonogram-solver-01",
       "from": "",
@@ -268,25 +275,18 @@
       "from": "",
       "to": "",
       "time_epoch": 1796221466
-    },
-    {
-      "agent": "deepseek",
-      "task": "nonogram-solver-01",
-      "from": "",
-      "to": "",
-      "time_epoch": 1796221451
     }
   ],
   "quotas": {
-    "neon": 92,
+    "neon": 91,
     "deepseek": 50,
-    "hydrogen": 92,
+    "hydrogen": 91,
     "claude": 74,
     "glm": 50,
     "qwen": 50,
     "tencent": 50,
     "kimi": 50
   },
-  "quota_updated_at": "2026-12-03T07:13:09.601761+07:00",
+  "quota_updated_at": "2026-12-03T07:18:08.141485+07:00",
   "quota_errors": []
 }
