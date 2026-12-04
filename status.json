@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1796343194,
-  "generated_at_wib": "2026-12-04T07:13:14.496311+07:00",
+  "generated_at": 1796343489,
+  "generated_at_wib": "2026-12-04T07:18:09.346834+07:00",
   "agents": [
     {
       "id": "muse",
@@ -31,11 +31,11 @@
       "task_slug": "belajar-cali",
       "task_label": "belajar-cali",
       "status": "kerja",
-      "last_update_epoch": 1796343197,
+      "last_update_epoch": 1796343209,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796342914,
-        "latest_round_mtime": 1796343197,
+        "dir_mtime": 1796343458,
+        "latest_round_mtime": 1796343209,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
@@ -239,7 +239,7 @@
       "task": "belajar-calibration-11",
       "from": "",
       "to": "",
-      "time_epoch": 1796343197
+      "time_epoch": 1796343209
     },
     {
       "agent": "neon",
@@ -287,6 +287,6 @@
     "tencent": 50,
     "kimi": 50
   },
-  "quota_updated_at": "2026-12-04T07:13:14.496311+07:00",
+  "quota_updated_at": "2026-12-04T07:18:09.346834+07:00",
   "quota_errors": []
 }
