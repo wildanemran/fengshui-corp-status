@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1796429605,
-  "generated_at_wib": "2026-12-05T07:13:25.449648+07:00",
+  "generated_at": 1796429891,
+  "generated_at_wib": "2026-12-05T07:18:11.132959+07:00",
   "agents": [
     {
       "id": "muse",
@@ -10,10 +10,10 @@
       "task_slug": "belajar-sprt",
       "task_label": "belajar-sprt",
       "status": "kerja",
-      "last_update_epoch": 1796429360,
+      "last_update_epoch": 1796429765,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796429360,
+        "dir_mtime": 1796429765,
         "latest_round_mtime": 1796429455,
         "has_result": false,
         "last_error": null,
@@ -34,21 +34,21 @@
       "last_update_epoch": 1796429455,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796429360,
+        "dir_mtime": 1796429765,
         "latest_round_mtime": 1796429455,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 89,
+      "quota_percent": 90,
       "quota": {
-        "percent": 89,
+        "percent": 90,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 89
+      "quotas": 90
     },
     {
       "id": "deepseek",
@@ -93,14 +93,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 89,
+      "quota_percent": 90,
       "quota": {
-        "percent": 89,
+        "percent": 90,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 89
+      "quotas": 90
     },
     {
       "id": "claude",
@@ -278,15 +278,15 @@
     }
   ],
   "quotas": {
-    "neon": 89,
+    "neon": 90,
     "deepseek": 50,
-    "hydrogen": 89,
+    "hydrogen": 90,
     "claude": 100,
     "glm": 50,
     "qwen": 50,
     "tencent": 50,
     "kimi": 50
   },
-  "quota_updated_at": "2026-12-05T07:13:25.449648+07:00",
+  "quota_updated_at": "2026-12-05T07:18:11.132959+07:00",
   "quota_errors": []
 }
