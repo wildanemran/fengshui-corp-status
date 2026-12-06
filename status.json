@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": 1796515993,
-  "generated_at_wib": "2026-12-06T07:13:13.853005+07:00",
+  "generated_at": 1796516299,
+  "generated_at_wib": "2026-12-06T07:18:19.348698+07:00",
   "agents": [
     {
       "id": "muse",
@@ -10,10 +10,10 @@
       "task_slug": "belajar-judg",
       "task_label": "belajar-judg",
       "status": "kerja",
-      "last_update_epoch": 1796515938,
+      "last_update_epoch": 1796516294,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796515918,
+        "dir_mtime": 1796516294,
         "latest_round_mtime": 1796515982,
         "has_result": false,
         "last_error": null,
@@ -34,21 +34,21 @@
       "last_update_epoch": 1796515982,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796515918,
+        "dir_mtime": 1796516294,
         "latest_round_mtime": 1796515982,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 100,
+      "quota_percent": 99,
       "quota": {
-        "percent": 100,
+        "percent": 99,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 100
+      "quotas": 99
     },
     {
       "id": "deepseek",
@@ -93,14 +93,14 @@
         "last_error_time": null,
         "progress": null
       },
-      "quota_percent": 100,
+      "quota_percent": 99,
       "quota": {
-        "percent": 100,
+        "percent": 99,
         "pool": "gemini",
         "limiting": "weekly",
         "source": "agy /usage"
       },
-      "quotas": 100
+      "quotas": 99
     },
     {
       "id": "claude",
@@ -278,15 +278,15 @@
     }
   ],
   "quotas": {
-    "neon": 100,
+    "neon": 99,
     "deepseek": 50,
-    "hydrogen": 100,
+    "hydrogen": 99,
     "claude": 100,
     "glm": 50,
     "qwen": 50,
     "tencent": 50,
     "kimi": 50
   },
-  "quota_updated_at": "2026-12-06T07:13:13.853005+07:00",
+  "quota_updated_at": "2026-12-06T07:18:19.348698+07:00",
   "quota_errors": []
 }
