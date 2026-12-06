@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": 1796515701,
-  "generated_at_wib": "2026-12-06T07:08:21.034147+07:00",
+  "generated_at": 1796515993,
+  "generated_at_wib": "2026-12-06T07:13:13.853005+07:00",
   "agents": [
     {
       "id": "muse",
       "role": "Muse",
       "role_short": "MUSE",
-      "task_slug": "belajar-sprt",
-      "task_label": "belajar-sprt",
-      "status": "diam",
-      "last_update_epoch": 1796429765,
+      "task_slug": "belajar-judg",
+      "task_label": "belajar-judg",
+      "status": "kerja",
+      "last_update_epoch": 1796515938,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796429765,
-        "latest_round_mtime": 1796429455,
+        "dir_mtime": 1796515918,
+        "latest_round_mtime": 1796515982,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
@@ -28,14 +28,14 @@
       "id": "neon",
       "role": "Neon",
       "role_short": "NEON",
-      "task_slug": "belajar-sprt",
-      "task_label": "belajar-sprt",
-      "status": "diam",
-      "last_update_epoch": 1796429455,
+      "task_slug": "belajar-judg",
+      "task_label": "belajar-judg",
+      "status": "kerja",
+      "last_update_epoch": 1796515982,
       "progress": null,
       "raw": {
-        "dir_mtime": 1796429765,
-        "latest_round_mtime": 1796429455,
+        "dir_mtime": 1796515918,
+        "latest_round_mtime": 1796515982,
         "has_result": false,
         "last_error": null,
         "last_error_time": null,
@@ -236,6 +236,13 @@
   "events": [
     {
       "agent": "neon",
+      "task": "belajar-judge-13",
+      "from": "",
+      "to": "",
+      "time_epoch": 1796515982
+    },
+    {
+      "agent": "neon",
       "task": "belajar-sprt-12",
       "from": "",
       "to": "",
@@ -268,13 +275,6 @@
       "from": "",
       "to": "",
       "time_epoch": 1796222003
-    },
-    {
-      "agent": "neon",
-      "task": "nonogram-solver-01",
-      "from": "",
-      "to": "",
-      "time_epoch": 1796221610
     }
   ],
   "quotas": {
@@ -287,6 +287,6 @@
     "tencent": 50,
     "kimi": 50
   },
-  "quota_updated_at": "2026-12-06T07:08:21.034147+07:00",
+  "quota_updated_at": "2026-12-06T07:13:13.853005+07:00",
   "quota_errors": []
 }
